@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Prévia ilustrativa da atividade 3: Aplicação Orientada a Objetos em C# e Interface Web">
+  <rect width="640" height="360" fill="#0c100e"/>
+  <rect x="42" y="34" width="254" height="292" rx="14" fill="#101613" stroke="#2b3a31" stroke-width="2"/>
+  <rect x="316" y="34" width="282" height="136" rx="14" fill="#4ade80"/>
+  <rect x="316" y="190" width="282" height="136" rx="14" fill="#101613" stroke="#2b3a31" stroke-width="2"/>
+  <text x="68" y="80" fill="#4ade80" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="2">MÓDULO C#</text>
+  <text x="68" y="122" fill="#f6faf6" font-family="Georgia, serif" font-size="24" font-weight="700">Orientação</text>
+  <text x="68" y="152" fill="#f6faf6" font-family="Georgia, serif" font-size="24" font-weight="700">a Objetos</text>
+  <rect x="68" y="182" width="198" height="14" rx="7" fill="#1e2822"/>
+  <rect x="68" y="210" width="160" height="14" rx="7" fill="#1e2822"/>
+  <rect x="68" y="256" width="132" height="38" rx="8" fill="#4ade80"/>
+  <text x="134" y="280" text-anchor="middle" fill="#060807" font-family="sans-serif" font-size="14" font-weight="700">Executar</text>
+  <text x="336" y="102" fill="#060807" font-family="Georgia, serif" font-size="22" font-weight="700">Classes &amp; Métodos</text>
+  <text x="336" y="132" fill="#0b1f13" font-family="sans-serif" font-size="14" font-weight="600">Encapsulamento e regras de negócio</text>
+  <text x="336" y="246" fill="#f6faf6" font-family="Consolas, monospace" font-size="14">git commit -m "feat: sistema"</text>
+  <text x="336" y="280" fill="#b9c4bd" font-family="sans-serif" font-size="14">Versionamento organizado com Git</text>
+</svg>

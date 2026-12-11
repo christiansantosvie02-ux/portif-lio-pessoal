@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conhecimentos de Christian em JavaScript: manipulação do DOM, eventos, lógica e validação de dados.">
+  <title>JavaScript | Habilidades — Christian</title>
+  <link rel="stylesheet" href="../static/css/skill_javascript.css">
+</head>
+<body class="skill-javascript">
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="Voltar para o início do portfólio">
+        <span class="brand-mark" aria-hidden="true">CH</span>
+        <span>Christian</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="index.html#projetos">Projetos</a></li>
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a class="active" href="index.html#habilidades">Habilidades</a></li>
+          <li><a href="index.html#formacao">Formação</a></li>
+        </ul>
+        <a class="nav-cta" href="index.html#contato">Fale comigo &#8599;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="skill-page-hero" aria-labelledby="titulo-skill">
+      <div class="container">
+        <a class="breadcrumb-link" href="index.html#habilidades">&#8592; Voltar para todas as habilidades</a>
+
+        <div class="skill-hero-grid">
+          <div>
+            <span class="section-eyebrow">02 / Habilidade Técnica</span>
+            <h1 class="section-title" id="titulo-skill">
+              JavaScript <span class="text-green">Interativo</span>
+            </h1>
+            <p class="section-lead" style="margin-top: 16px;">
+              Desenvolvimento de comportamento dinâmico em páginas web por meio da manipulação do DOM, tratamento de eventos de usuário e validação de entradas.
+            </p>
+            <div class="skill-badge-list">
+              <span class="skill-badge">Manipulação do DOM</span>
+              <span class="skill-badge">Eventos</span>
+              <span class="skill-badge">Validação</span>
+              <span class="skill-badge">Funções &amp; Arrays</span>
+            </div>
+          </div>
+
+          <aside class="skill-summary-box" aria-label="Resumo da habilidade">
+            <h2>Principais pilares aplicados</h2>
+            <ul class="skill-summary-list">
+              <li>Seleção de elementos HTML e atualização dinâmica de conteúdo.</li>
+              <li>Escuta de eventos de clique, envio de formulário e teclado.</li>
+              <li>Estruturas condicionais, laços de repetição e funções modulares.</li>
+              <li>Validação de campos para evitar dados vazios ou inválidos.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="detalhes-js">
+      <div class="container">
+        <div class="skill-detail-grid">
+          <article class="skill-detail-card">
+            <h2 id="detalhes-js">O que foi desenvolvido</h2>
+            <p>
+              Com JavaScript, conectei a estrutura visual da página com regras de lógica no navegador, permitindo respostas imediatas às ações do usuário.
+            </p>
+            <ul>
+              <li>Criação de listas interativas e cálculos em tempo real.</li>
+              <li>Controle de estados visuais com classes CSS dinâmicas.</li>
+              <li>Boas práticas com <code>const</code>, <code>let</code> e funções claras.</li>
+            </ul>
+          </article>
+
+          <article class="skill-detail-card">
+            <h2>Exemplo de lógica aplicada</h2>
+            <p>Validação simples de entrada antes de processar dados:</p>
+            <pre class="code-snippet"><code>function validarCampo(valor) {
+  const texto = valor.trim();
+  if (!texto) {
+    return "Preencha o campo obrigatório.";
+  }
+  return texto;
+}</code></pre>
+          </article>
+        </div>
+
+        <nav class="other-skills-nav" aria-label="Explorar outras habilidades">
+          <a class="btn-outline" href="skill_html-css.html">HTML5 &amp; CSS3 &#8594;</a>
+          <a class="btn-outline" href="skill-python.html">Python &#8594;</a>
+          <a class="btn-outline" href="skill_csharp.html">C# &#8594;</a>
+          <a class="btn-outline" href="skill_banco-de-dados.html">Banco de Dados &#8594;</a>
+          <a class="btn-outline" href="skill_git.html">Git &amp; GitHub &#8594;</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a class="brand-logo" href="index.html">
+          <span class="brand-mark" aria-hidden="true">CH</span>
+          <span>Christian</span>
+        </a>
+        <p class="footer-copy">Christian Santos Vieira &bull; 2026 &mdash; Portfólio de Desenvolvimento de Sistemas.</p>
+      </div>
+      <a class="back-to-top" href="#topo">Voltar ao topo &#8593;</a>
+    </div>
+  </footer>
+</body>
+</html>

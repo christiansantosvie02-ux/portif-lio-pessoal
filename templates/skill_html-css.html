@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conhecimentos de Christian em HTML5 e CSS3: semântica, Flexbox, CSS Grid, acessibilidade e design responsivo.">
+  <title>HTML5 &amp; CSS3 | Habilidades — Christian</title>
+  <link rel="stylesheet" href="../static/css/skill_html-css.css">
+</head>
+<body class="skill-html-css">
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="Voltar para o início do portfólio">
+        <span class="brand-mark" aria-hidden="true">CH</span>
+        <span>Christian</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="index.html#projetos">Projetos</a></li>
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a class="active" href="index.html#habilidades">Habilidades</a></li>
+          <li><a href="index.html#formacao">Formação</a></li>
+        </ul>
+        <a class="nav-cta" href="index.html#contato">Fale comigo &#8599;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="skill-page-hero" aria-labelledby="titulo-skill">
+      <div class="container">
+        <a class="breadcrumb-link" href="index.html#habilidades">&#8592; Voltar para todas as habilidades</a>
+
+        <div class="skill-hero-grid">
+          <div>
+            <span class="section-eyebrow">01 / Habilidade Técnica</span>
+            <h1 class="section-title" id="titulo-skill">
+              HTML5 &amp; <span class="text-green">CSS3</span>
+            </h1>
+            <p class="section-lead" style="margin-top: 16px;">
+              Construção de estruturas web semânticas, estilização moderna sem frameworks e layouts responsivos adaptados para desktop (1366px), tablet (768px) e celular (390px).
+            </p>
+            <div class="skill-badge-list">
+              <span class="skill-badge">HTML5 Semântico</span>
+              <span class="skill-badge">Flexbox</span>
+              <span class="skill-badge">CSS Grid</span>
+              <span class="skill-badge">Media Queries</span>
+              <span class="skill-badge">Acessibilidade</span>
+            </div>
+          </div>
+
+          <aside class="skill-summary-box" aria-label="Resumo da habilidade">
+            <h2>Principais pilares aplicados</h2>
+            <ul class="skill-summary-list">
+              <li>Uso correto de header, nav, main, section, article e footer.</li>
+              <li>Organização visual com margin, padding, border e variáveis CSS.</li>
+              <li>Estados de hover e focus-visible para navegação por teclado.</li>
+              <li>Textos alternativos descritivos em imagens informativas.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="detalhes-html">
+      <div class="container">
+        <div class="skill-detail-grid">
+          <article class="skill-detail-card">
+            <h2 id="detalhes-html">O que foi desenvolvido</h2>
+            <p>
+              Durante a disciplina de Linguagem de Marcação, pratiquei a separação clara entre estrutura (HTML) e apresentação (CSS externo), evitando estilos inline e mantendo o código identado e fácil de dar manutenção.
+            </p>
+            <ul>
+              <li>Criação de menus de navegação e âncoras internas funcionais.</li>
+              <li>Alinhamento de cards e seções com Flexbox e Grid Layout.</li>
+              <li>Contraste de cores planejado para leitura confortável.</li>
+            </ul>
+          </article>
+
+          <article class="skill-detail-card">
+            <h2>Exemplo de organização CSS</h2>
+            <p>Uso de CSS Grid responsivo com variáveis de tema:</p>
+            <pre class="code-snippet"><code>.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+@media (max-width: 768px) {
+  .skills-grid { grid-template-columns: 1fr; }
+}</code></pre>
+          </article>
+        </div>
+
+        <nav class="other-skills-nav" aria-label="Explorar outras habilidades">
+          <a class="btn-outline" href="skill_javascript.html">JavaScript &#8594;</a>
+          <a class="btn-outline" href="skill-python.html">Python &#8594;</a>
+          <a class="btn-outline" href="skill_csharp.html">C# &#8594;</a>
+          <a class="btn-outline" href="skill_banco-de-dados.html">Banco de Dados &#8594;</a>
+          <a class="btn-outline" href="skill_git.html">Git &amp; GitHub &#8594;</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a class="brand-logo" href="index.html">
+          <span class="brand-mark" aria-hidden="true">CH</span>
+          <span>Christian</span>
+        </a>
+        <p class="footer-copy">Christian Santos Vieira &bull; 2026 &mdash; Portfólio de Desenvolvimento de Sistemas.</p>
+      </div>
+      <a class="back-to-top" href="#topo">Voltar ao topo &#8593;</a>
+    </div>
+  </footer>
+</body>
+</html>

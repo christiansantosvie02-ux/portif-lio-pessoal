@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" aria-label="Ilustração representativa do desenvolvedor Christian">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#c8f065" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#1b1e26" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0e1014" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="440" fill="#0e1014"/>
+  <rect width="400" height="440" fill="url(#glow)"/>
+  <!-- Grade sutil -->
+  <g stroke="#232732" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="88" x2="400" y2="88"/>
+    <line x1="0" y1="176" x2="400" y2="176"/>
+    <line x1="0" y1="264" x2="400" y2="264"/>
+    <line x1="0" y1="352" x2="400" y2="352"/>
+    <line x1="100" y1="0" x2="100" y2="440"/>
+    <line x1="200" y1="0" x2="200" y2="440"/>
+    <line x1="300" y1="0" x2="300" y2="440"/>
+  </g>
+  <!-- Silhueta estilizada -->
+  <circle cx="200" cy="158" r="64" fill="#1c2029" stroke="#c8f065" stroke-width="2.5"/>
+  <path d="M90 398 C90 302 138 258 200 258 C262 258 310 302 310 398 Z" fill="#1c2029" stroke="#c8f065" stroke-width="2.5"/>
+  <!-- Símbolo de código -->
+  <text x="200" y="170" text-anchor="middle" fill="#f5f5f3" font-family="Georgia, serif" font-size="44" font-weight="700">CH</text>
+  <rect x="132" y="314" width="136" height="34" rx="8" fill="#0b0c0f" stroke="#323746"/>
+  <text x="200" y="336" text-anchor="middle" fill="#c8f065" font-family="Consolas, monospace" font-size="14">&lt;dev_sistemas /&gt;</text>
+</svg>

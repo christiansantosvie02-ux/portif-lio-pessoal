@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Prévia ilustrativa da atividade 2: Sistema de Cadastro e Lógica em Python e SQL">
+  <rect width="640" height="360" fill="#14171f"/>
+  <rect x="38" y="30" width="564" height="300" rx="14" fill="#0b0c0f" stroke="#2c3140" stroke-width="2"/>
+  <rect x="38" y="30" width="564" height="42" rx="14" fill="#181b24"/>
+  <circle cx="64" cy="51" r="6" fill="#c8f065"/>
+  <circle cx="84" cy="51" r="6" fill="#474e61"/>
+  <circle cx="104" cy="51" r="6" fill="#474e61"/>
+  <text x="132" y="56" fill="#b4b9c4" font-family="Consolas, monospace" font-size="14">sistema_cadastro.py — SQLite / SQL</text>
+  <text x="64" y="114" fill="#c8f065" font-family="Consolas, monospace" font-size="16">CREATE TABLE alunos (</text>
+  <text x="88" y="144" fill="#f5f5f3" font-family="Consolas, monospace" font-size="15">id INT PRIMARY KEY,</text>
+  <text x="88" y="172" fill="#f5f5f3" font-family="Consolas, monospace" font-size="15">nome VARCHAR(120) NOT NULL,</text>
+  <text x="88" y="200" fill="#f5f5f3" font-family="Consolas, monospace" font-size="15">curso VARCHAR(80)</text>
+  <text x="64" y="228" fill="#c8f065" font-family="Consolas, monospace" font-size="16">);</text>
+  <rect x="64" y="254" width="512" height="48" rx="8" fill="#161920" stroke="#323746"/>
+  <text x="84" y="283" fill="#c8f065" font-family="sans-serif" font-size="15" font-weight="700">✓ Operações CRUD integradas com consultas SQL</text>
+</svg>

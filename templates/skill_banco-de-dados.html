@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conhecimentos de Christian em Banco de Dados: modelagem relacional, SQL, chaves e operações CRUD.">
+  <title>Banco de Dados | Habilidades — Christian</title>
+  <link rel="stylesheet" href="../static/css/skill_banco-de-dados.css">
+</head>
+<body class="skill-database">
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="Voltar para o início do portfólio">
+        <span class="brand-mark" aria-hidden="true">CH</span>
+        <span>Christian</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="index.html#projetos">Projetos</a></li>
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a class="active" href="index.html#habilidades">Habilidades</a></li>
+          <li><a href="index.html#formacao">Formação</a></li>
+        </ul>
+        <a class="nav-cta" href="index.html#contato">Fale comigo &#8599;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="skill-page-hero" aria-labelledby="titulo-skill">
+      <div class="container">
+        <a class="breadcrumb-link" href="index.html#habilidades">&#8592; Voltar para todas as habilidades</a>
+
+        <div class="skill-hero-grid">
+          <div>
+            <span class="section-eyebrow">05 / Habilidade Técnica</span>
+            <h1 class="section-title" id="titulo-skill">
+              Banco de Dados <span class="text-green">Relacional</span>
+            </h1>
+            <p class="section-lead" style="margin-top: 16px;">
+              Planejamento e modelagem de tabelas, definição de chaves primárias e estrangeiras e escrita de comandos SQL para armazenar e consultar informações com integridade.
+            </p>
+            <div class="skill-badge-list">
+              <span class="skill-badge">Modelagem DER</span>
+              <span class="skill-badge">SQL (DDL &amp; DML)</span>
+              <span class="skill-badge">Chaves &amp; Relações</span>
+              <span class="skill-badge">Consultas JOIN</span>
+            </div>
+          </div>
+
+          <aside class="skill-summary-box" aria-label="Resumo da habilidade">
+            <h2>Principais pilares aplicados</h2>
+            <ul class="skill-summary-list">
+              <li>Criação de tabelas com tipos adequados e restrições NOT NULL.</li>
+              <li>Relacionamentos 1:N e N:N utilizando chaves estrangeiras.</li>
+              <li>Operações CRUD: INSERT, SELECT, UPDATE e DELETE.</li>
+              <li>Filtros com WHERE e ordenação com ORDER BY.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="detalhes-bd">
+      <div class="container">
+        <div class="skill-detail-grid">
+          <article class="skill-detail-card">
+            <h2 id="detalhes-bd">O que foi desenvolvido</h2>
+            <p>
+              Aprendi a organizar informações de forma estruturada antes de escrever código, garantindo que os dados de uma aplicação permaneçam consistentes e fáceis de consultar.
+            </p>
+            <ul>
+              <li>Levantamento de entidades e atributos do sistema.</li>
+              <li>Normalização básica para evitar redundância de dados.</li>
+              <li>Escrita de consultas SQL claras e objetivas.</li>
+            </ul>
+          </article>
+
+          <article class="skill-detail-card">
+            <h2>Exemplo de consulta SQL</h2>
+            <p>Criação e consulta filtrada em tabela relacional:</p>
+            <pre class="code-snippet"><code>SELECT nome, curso
+FROM estudantes
+WHERE status = 'ativo'
+ORDER BY nome ASC;</code></pre>
+          </article>
+        </div>
+
+        <nav class="other-skills-nav" aria-label="Explorar outras habilidades">
+          <a class="btn-outline" href="skill_html-css.html">HTML5 &amp; CSS3 &#8594;</a>
+          <a class="btn-outline" href="skill_javascript.html">JavaScript &#8594;</a>
+          <a class="btn-outline" href="skill-python.html">Python &#8594;</a>
+          <a class="btn-outline" href="skill_csharp.html">C# &#8594;</a>
+          <a class="btn-outline" href="skill_git.html">Git &amp; GitHub &#8594;</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a class="brand-logo" href="index.html">
+          <span class="brand-mark" aria-hidden="true">CH</span>
+          <span>Christian</span>
+        </a>
+        <p class="footer-copy">Christian Santos Vieira &bull; 2026 &mdash; Portfólio de Desenvolvimento de Sistemas.</p>
+      </div>
+      <a class="back-to-top" href="#topo">Voltar ao topo &#8593;</a>
+    </div>
+  </footer>
+</body>
+</html>
