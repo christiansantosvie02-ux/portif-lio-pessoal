@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Conhecimentos de Christian em HTML5 e CSS3: semântica, Flexbox, CSS Grid, acessibilidade e design responsivo.">
-  <title>HTML5 &amp; CSS3 | Habilidades — Christian</title>
-  <link rel="stylesheet" href="../static/css/skill_html-css.css">
+  <meta name="description" content="Conhecimentos de Christian em Banco de Dados: modelagem relacional, SQL, chaves e operações CRUD.">
+  <title>Banco de Dados | Habilidades — Christian</title>
+  <link rel="stylesheet" href="../skill_banco-de-dados.css">
 </head>
-<body class="skill-html-css">
+<body class="skill-database">
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
   <header class="site-header" id="topo">
@@ -36,70 +36,64 @@
 
         <div class="skill-hero-grid">
           <div>
-            <span class="section-eyebrow">01 / Habilidade Técnica</span>
+            <span class="section-eyebrow">05 / Habilidade Técnica</span>
             <h1 class="section-title" id="titulo-skill">
-              HTML5 &amp; <span class="text-green">CSS3</span>
+              Banco de Dados <span class="text-green">Relacional</span>
             </h1>
             <p class="section-lead" style="margin-top: 16px;">
-              Construção de estruturas web semânticas, estilização moderna sem frameworks e layouts responsivos adaptados para desktop (1366px), tablet (768px) e celular (390px).
+              Planejamento e modelagem de tabelas, definição de chaves primárias e estrangeiras e escrita de comandos SQL para armazenar e consultar informações com integridade.
             </p>
             <div class="skill-badge-list">
-              <span class="skill-badge">HTML5 Semântico</span>
-              <span class="skill-badge">Flexbox</span>
-              <span class="skill-badge">CSS Grid</span>
-              <span class="skill-badge">Media Queries</span>
-              <span class="skill-badge">Acessibilidade</span>
+              <span class="skill-badge">Modelagem DER</span>
+              <span class="skill-badge">SQL (DDL &amp; DML)</span>
+              <span class="skill-badge">Chaves &amp; Relações</span>
+              <span class="skill-badge">Consultas JOIN</span>
             </div>
           </div>
 
           <aside class="skill-summary-box" aria-label="Resumo da habilidade">
             <h2>Principais pilares aplicados</h2>
             <ul class="skill-summary-list">
-              <li>Uso correto de header, nav, main, section, article e footer.</li>
-              <li>Organização visual com margin, padding, border e variáveis CSS.</li>
-              <li>Estados de hover e focus-visible para navegação por teclado.</li>
-              <li>Textos alternativos descritivos em imagens informativas.</li>
+              <li>Criação de tabelas com tipos adequados e restrições NOT NULL.</li>
+              <li>Relacionamentos 1:N e N:N utilizando chaves estrangeiras.</li>
+              <li>Operações CRUD: INSERT, SELECT, UPDATE e DELETE.</li>
+              <li>Filtros com WHERE e ordenação com ORDER BY.</li>
             </ul>
           </aside>
         </div>
       </div>
     </section>
 
-    <section class="section-block" aria-labelledby="detalhes-html">
+    <section class="section-block" aria-labelledby="detalhes-bd">
       <div class="container">
         <div class="skill-detail-grid">
           <article class="skill-detail-card">
-            <h2 id="detalhes-html">O que foi desenvolvido</h2>
+            <h2 id="detalhes-bd">O que foi desenvolvido</h2>
             <p>
-              Durante a disciplina de Linguagem de Marcação, pratiquei a separação clara entre estrutura (HTML) e apresentação (CSS externo), evitando estilos inline e mantendo o código identado e fácil de dar manutenção.
+              Aprendi a organizar informações de forma estruturada antes de escrever código, garantindo que os dados de uma aplicação permaneçam consistentes e fáceis de consultar.
             </p>
             <ul>
-              <li>Criação de menus de navegação e âncoras internas funcionais.</li>
-              <li>Alinhamento de cards e seções com Flexbox e Grid Layout.</li>
-              <li>Contraste de cores planejado para leitura confortável.</li>
+              <li>Levantamento de entidades e atributos do sistema.</li>
+              <li>Normalização básica para evitar redundância de dados.</li>
+              <li>Escrita de consultas SQL claras e objetivas.</li>
             </ul>
           </article>
 
           <article class="skill-detail-card">
-            <h2>Exemplo de organização CSS</h2>
-            <p>Uso de CSS Grid responsivo com variáveis de tema:</p>
-            <pre class="code-snippet"><code>.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
-}
-
-@media (max-width: 768px) {
-  .skills-grid { grid-template-columns: 1fr; }
-}</code></pre>
+            <h2>Exemplo de consulta SQL</h2>
+            <p>Criação e consulta filtrada em tabela relacional:</p>
+            <pre class="code-snippet"><code>SELECT nome, curso
+FROM estudantes
+WHERE status = 'ativo'
+ORDER BY nome ASC;</code></pre>
           </article>
         </div>
 
         <nav class="other-skills-nav" aria-label="Explorar outras habilidades">
+          <a class="btn-outline" href="skill_html-css.html">HTML5 &amp; CSS3 &#8594;</a>
           <a class="btn-outline" href="skill_javascript.html">JavaScript &#8594;</a>
           <a class="btn-outline" href="skill-python.html">Python &#8594;</a>
           <a class="btn-outline" href="skill_csharp.html">C# &#8594;</a>
-          <a class="btn-outline" href="skill_banco-de-dados.html">Banco de Dados &#8594;</a>
           <a class="btn-outline" href="skill_git.html">Git &amp; GitHub &#8594;</a>
         </nav>
       </div>

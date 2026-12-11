@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Conhecimentos de Christian em C#: programação orientada a objetos, classes, encapsulamento e tipagem forte.">
-  <title>C# (.NET) | Habilidades — Christian</title>
-  <link rel="stylesheet" href="../static/css/skill_csharp.css">
+  <meta name="description" content="Conhecimentos de Christian em HTML5 e CSS3: semântica, Flexbox, CSS Grid, acessibilidade e design responsivo.">
+  <title>HTML5 &amp; CSS3 | Habilidades — Christian</title>
+  <link rel="stylesheet" href="../skill_html-css.css">
 </head>
-<body class="skill-csharp">
+<body class="skill-html-css">
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
   <header class="site-header" id="topo">
@@ -36,68 +36,69 @@
 
         <div class="skill-hero-grid">
           <div>
-            <span class="section-eyebrow">04 / Habilidade Técnica</span>
+            <span class="section-eyebrow">01 / Habilidade Técnica</span>
             <h1 class="section-title" id="titulo-skill">
-              C# &amp; <span class="text-green">Orientação a Objetos</span>
+              HTML5 &amp; <span class="text-green">CSS3</span>
             </h1>
             <p class="section-lead" style="margin-top: 16px;">
-              Desenvolvimento estruturado com linguagem fortemente tipada, aplicando classes, objetos, propriedades, construtores e encapsulamento.
+              Construção de estruturas web semânticas, estilização moderna sem frameworks e layouts responsivos adaptados para desktop, tablete celular.
             </p>
             <div class="skill-badge-list">
-              <span class="skill-badge">Classes &amp; Objetos</span>
-              <span class="skill-badge">Encapsulamento</span>
-              <span class="skill-badge">Herança</span>
-              <span class="skill-badge">Tipagem Forte</span>
+              <span class="skill-badge">HTML5 Semântico</span>
+              <span class="skill-badge">Flexbox</span>
+              <span class="skill-badge">CSS Grid</span>
+              <span class="skill-badge">Media Queries</span>
+              <span class="skill-badge">Acessibilidade</span>
             </div>
           </div>
 
           <aside class="skill-summary-box" aria-label="Resumo da habilidade">
             <h2>Principais pilares aplicados</h2>
             <ul class="skill-summary-list">
-              <li>Modelagem de entidades reais por meio de classes em C#.</li>
-              <li>Uso de propriedades e modificadores de acesso.</li>
-              <li>Implementação de métodos para regras de negócio.</li>
-              <li>Organização de coleções com <code>List&lt;T&gt;</code>.</li>
+              <li>Uso correto de header, nav, main, section, article e footer.</li>
+              <li>Organização visual com margin, padding, border e variáveis CSS.</li>
+              <li>Estados de hover e focus-visible para navegação por teclado.</li>
+              <li>Textos alternativos descritivos em imagens informativas.</li>
             </ul>
           </aside>
         </div>
       </div>
     </section>
 
-    <section class="section-block" aria-labelledby="detalhes-csharp">
+    <section class="section-block" aria-labelledby="detalhes-html">
       <div class="container">
         <div class="skill-detail-grid">
           <article class="skill-detail-card">
-            <h2 id="detalhes-csharp">O que foi desenvolvido</h2>
+            <h2 id="detalhes-html">O que foi desenvolvido</h2>
             <p>
-              Com C#, aprofundei o raciocínio em Programação Orientada a Objetos, aprendendo a dividir sistemas em responsabilidades claras e reutilizáveis.
+              Durante a disciplina de Linguagem de Marcação, pratiquei a separação clara entre estrutura (HTML) e apresentação (CSS externo), evitando estilos inline e mantendo o código identado e fácil de dar manutenção.
             </p>
             <ul>
-              <li>Criação de construtores e validação em métodos.</li>
-              <li>Uso de estruturas de controle e manipulação de coleções.</li>
-              <li>Base sólida para evoluir em aplicações .NET.</li>
+              <li>Criação de menus de navegação e âncoras internas funcionais.</li>
+              <li>Alinhamento de cards e seções com Flexbox e Grid Layout.</li>
+              <li>Contraste de cores planejado para leitura confortável.</li>
             </ul>
           </article>
 
           <article class="skill-detail-card">
-            <h2>Exemplo de classe em C#</h2>
-            <p>Estrutura básica de uma entidade com encapsulamento:</p>
-            <pre class="code-snippet"><code>public class Estudante
-{
-    public string Nome { get; private set; }
+            <h2>Exemplo de organização CSS</h2>
+            <p>Uso de CSS Grid responsivo com variáveis de tema:</p>
+            <pre class="code-snippet"><code>.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
 
-    public Estudante(string nome)
-    {
-        Nome = nome;
-    }
+@media (max-width: 768px) {
+  .skills-grid { grid-template-columns: 1fr; }
 }</code></pre>
           </article>
         </div>
 
         <nav class="other-skills-nav" aria-label="Explorar outras habilidades">
-          <a class="btn-outline" href="skill_html-css.html">HTML5 &amp; CSS3 &#8594;</a>
           <a class="btn-outline" href="skill_javascript.html">JavaScript &#8594;</a>
           <a class="btn-outline" href="skill-python.html">Python &#8594;</a>
+          <a class="btn-outline" href="skill_csharp.html">C# &#8594;</a>
           <a class="btn-outline" href="skill_banco-de-dados.html">Banco de Dados &#8594;</a>
           <a class="btn-outline" href="skill_git.html">Git &amp; GitHub &#8594;</a>
         </nav>
